@@ -1,0 +1,151 @@
+/* RESET + BASICS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    display: fleX;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #111;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.nav-btn {
+    padding: 8px 16px;
+    border: none;
+    background: #ff7a00;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+    min-height: 80vh;
+    background: #f5f5f5;
+}
+
+/* HERO TEXT */
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* HERO FORM */
+.hero-form {
+    background: rgb(255, 255, 255);
+    padding: 30px;
+    width: 100%;
+    max-width: 360px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hero-form h2 {
+    margin-bottom: 20px;
+}
+
+.hero-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hero-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.hero-form button {
+    padding: 10px;
+    border: none;
+    background: #111;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+@media (max-width: 900px) {
+  /* HEADER */
+  .header {
+    padding: 20px 30px;
+  }
+
+  /* HERO */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+    padding: 60px 30px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-form {
+    width: 100%;
+    max-width: 360px;
+  }
+}
+@media (max-width: 600px) {
+  /* HEADER */
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* HERO TEXT */
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .hero-text p {
+    font-size: 16px;
+  }
+
+  /* HERO FORM */
+  .hero-form {
+    padding: 20px;
+  }
+}
